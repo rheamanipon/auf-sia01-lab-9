@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Detail</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header detail-header">
+    <div class="nav-row">
+      <strong class="brand">JobSync</strong>
+      <nav>
+        <a href="index.html">Jobs</a>
+      </nav>
+    </div>
+    <div class="hero-copy">
+      <h1>JobSync</h1>
+      <p>Sync your career goals with real opportunities. Explore job openings and apply instantly with a seamless and efficient application experience.</p>
+      <a class="back-link" href="index.html">← Back to Listings</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-grid">
+      <div id="job-loading" class="job-loading hidden">Loading job details...</div>
+      <article id="job-detail" class="job-card hidden">
+        <div id="job-error" class="hidden"></div>
+        <div id="job-content" class="job-content hidden">
+          <h2 id="job-title"></h2>
+          <p id="job-description"></p>
+          <div class="meta-row">
+            <span id="job-salary"></span>
+            <span id="job-deadline"></span>
+          </div>
+          <strong>Required Skills:</strong>
+          <ul id="job-skills" class="skill-list"></ul>
+        </div>
+      </article>
+
+      <section id="application-section" class="application-card hidden">
+        <h2>Apply for this Job</h2>
+        <form id="application-form">
+          <input id="job-id" type="hidden">
+
+          <label for="applicant-email">Email Address</label>
+          <input id="applicant-email" type="email" placeholder="you@example.com" required>
+
+          <label for="cv-file">Upload CV</label>
+          <input id="cv-file" type="file" accept="application/pdf,image/png,image/jpeg,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+
+          <button type="submit">Submit Application</button>
+        </form>
+        <div id="application-status" class="hidden"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="jobs.js"></script>
+</body>
+</html>

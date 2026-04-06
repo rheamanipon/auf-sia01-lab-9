@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Listings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="nav-row">
+      <strong class="brand">JobSync</strong>
+      <nav>
+        <a href="index.html">Jobs</a>
+      </nav>
+    </div>
+    <div class="hero-copy">
+      <h1>Find Your Next Career Move</h1>
+      <p>Sync your career goals with real opportunities. Explore job openings and apply instantly with a seamless and efficient application experience.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="jobs-section">
+      <div id="jobs-loading">Loading jobs from Supabase...</div>
+      <div id="jobs-error" class="hidden"></div>
+      <div id="jobs-container" class="jobs-grid"></div>
+    </section>
+  </main>
+
+  <script src="jobs.js"></script>
+</body>
+</html>
